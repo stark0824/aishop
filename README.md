@@ -1,56 +1,30 @@
-ThinkPHP 6.0
-===============
+# 商城 Web 服务
 
-> 运行环境要求PHP7.2+，兼容PHP8.1
+本项目是一个使用 ThinkPHP 6.0 框架开发的电商商城系统后端服务，提供商品管理、订单流程、购物车、会员体系、营销工具等完整电商功能。后端 API 采用 RESTful 设计，可搭配任意前端（如 Vue3、UniApp 等）小程序商城。
 
-[官方应用服务市场](https://market.topthink.com) | [`ThinkAPI`——官方统一API服务](https://docs.topthink.com/think-api)
+## 技术栈
+ - 后端框架：ThinkPHP 6.0（LTS）
+ - 编程语言：PHP 7.4+ 
+ - 数据库：MySQL 5.7+
+ - 缓存/队列：Redis 6.0
+ - 其他组件：Composer、JWT（用户认证）
 
-ThinkPHPV6.0版本由[亿速云](https://www.yisu.com/)独家赞助发布。
-
-## 主要新特性
-
-* 采用`PHP7`强类型（严格模式）
-* 支持更多的`PSR`规范
-* 原生多应用支持
-* 更强大和易用的查询
-* 全新的事件系统
-* 模型事件和数据库事件统一纳入事件系统
-* 模板引擎分离出核心
-* 内部功能中间件化
-* SESSION/Cookie机制改进
-* 对Swoole以及协程支持改进
-* 对IDE更加友好
-* 统一和精简大量用法
-
-## 安装
-
-~~~
-composer create-project topthink/think tp 6.0.*
-~~~
-
-如果需要更新框架使用
-~~~
-composer update topthink/framework
-~~~
-
-## 文档
-
-[完全开发手册](https://www.kancloud.cn/manual/thinkphp6_0/content)
-
-## 参与开发
-
-请参阅 [ThinkPHP 核心框架包](https://github.com/top-think/framework)。
-
-## 版权信息
-
-ThinkPHP遵循Apache2开源协议发布，并提供免费使用。
-
-本项目包含的第三方源码和二进制文件之版权信息另行标注。
-
-版权所有Copyright © 2006-2021 by ThinkPHP (http://thinkphp.cn)
-
-All rights reserved。
-
-ThinkPHP® 商标和著作权所有者为上海顶想信息科技有限公司。
-
-更多细节参阅 [LICENSE.txt](LICENSE.txt)
+## 项目目录
+```bash
+.
+├── app # 应用目录
+│   ├── admin # 后台管理
+│   ├── command # 命令
+│   ├── common # 公共目录
+│   └── web # 前台
+├── composer.json # 依赖包管理
+├── composer.lock # 锁定依赖包版本
+├── config # 配置文件
+├── extend # 扩展目录
+├── LICENSE.txt # 许可协议
+├── public # 静态资源
+├── README.md # 项目说明
+├── route # 路由
+├── think # 框架入口
+└── vendor # 第三方依赖包
+```
